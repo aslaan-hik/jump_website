@@ -20,7 +20,6 @@
 }
 .tsukimi-rounded-regular {
     font-family: "Tsukimi Rounded", sans-serif;
-    font-weight: 400;
     font-style: normal;
     font-weight: 900;
 }
@@ -120,25 +119,25 @@ main div
     background-size: cover;
     background-repeat: no-repeat;
 }
-#page2_nav, #page2_content
-{
-    width: 1802px; 
+#page2_content
+{  width: 70%;
     margin: auto;
 }
 #page2_header{
     background-image: url("jump_project_images/real_header_1.png");
     background-size: 100% 100%;
     background-repeat: no repeat;
-    height: 250px;
+    height: 10%;
     display: flex;
     flex-direction: column;
     align-items: center;
     font-family: 'pixelify sans', sans-serif;
     color: white;
     text-shadow: 4px 4px 3px rgb(41, 41, 121) ;
-    font-size: 50px;
-    gap: 40px;
+    font-size: 2vw;
+    gap: 10px;
     padding: 20px;
+    
 
 }
 #page2_header p, h1{
@@ -146,7 +145,7 @@ main div
 }
 #page2_header p
 {
-    font-size: 20px;
+    font-size: 1.5vw;
 }
 
 #page2_content
@@ -158,23 +157,21 @@ main div
 {
     display: flex;
     justify-content: center;
-    gap: 100px;
 }
 #page2_nav button{
     background-image: url("jump_project_images/blue_button-removebg-preview.png");
-    background-size: cover;
+    background-size: 100% ;
     background-repeat: no-repeat;
-    width: 250px;
-    height: 80px;
+    width: 19%;
     border-radius: 30%;
     background-position: center;
     background-position-x: center;
-    font-size: 35px;
+    font-size: 1.5vw;
+    padding: 5%;
     font-family: 'pixelify sans', sans-serif;
     color: white;
     background-color: transparent;
     border: none;
-    margin-top: 20px;
 }
 .page2_subcontent
 {
@@ -184,24 +181,21 @@ main div
                             "chart box1"
                             "chart box2"
                             "chart box2";
-    grid-gap: 30px ;
-    margin-top: 30px;
+    grid-gap: 10px ;
     box-sizing: border-box;
-    width: 1802px;
-    
 }
 #oc_charts
 {
     grid-area: chart;
     display: flex;
     flex-direction: column;
-    width: 320px;
-    height: 90%;
+    height: 99%;
+    width: 80%;
     margin: auto;
     gap: 10px;
     
     align-items: center;
-    border : 7px solid var(--border-color) ; 
+    border : 5px solid var(--border-color) ; 
 
     background-image: url("jump_project_images/polka_dots2.png") ;
     background-size: cover;
@@ -211,17 +205,18 @@ main div
     color: var(--font-color);
     background-image: url("jump_project_images/all_ocs-removebg-preview.png");
     background-size: cover;
-    height: 140px;
-    width: 327px;
-    background-position: center -40px;
+    background-repeat: no-repeat;
+    width: 90%;
+    aspect-ratio: 3/1.7;
 
-    
+    background-position: center -5px ;
+
     display: flex;
     justify-content: center;
     align-items: center;
     margin: 0;
-    margin-bottom: 30px;
-    margin-top: 30px;
+    margin-bottom: 5%;
+    font-size: 1.5vw;
 
     
 }
@@ -229,10 +224,10 @@ main div
 #oc_charts select
 {
     background-color: var(--baby-blue);
-    color: white;
-    width: 90%;
-    height: 60px;
-    font-size: 25px;
+    color: #ffffff;
+    width: 95%;
+    aspect-ratio: 3/1;
+    font-size: 1.5vw;
     padding: 10px;
     border: none;
     border-radius: 20px;
@@ -241,32 +236,38 @@ main div
 #box1
 {
     grid-area: box1;
-    border: 7px solid var(--border-color);
-    width: 1200px;
-    font-size: 30px;
+    border: 5px solid var(--border-color);
+    font-size: 1.5vw;
     background-color: #EFF8FC;
+    width : 95%;
+    box-sizing: border-box;
 }
 #writing
 {
-    padding: 20px;
+    padding: 10px;
+}
+#box1 img
+{
+    width: 100%;
 }
 #box2
 {
     grid-area: box2;
-    width: 1200px;
+    width: 95%;
     display: flex;
     flex-direction: column;
-    gap: 40px;
-    margin-top: 40px;
+    gap: 10px;
     margin-bottom: 40px;
 }
 #box2 button
 {
-    height: 150px;
-    font-size: 50px;
+    width: 95%;
+    margin: auto;
+    aspect-ratio: 7/1;
+    font-size: 2vw;
     background-color: var(--baby-blue);
     color: white;
-    border-radius: 30px;
+    border-radius: 10px;
 }
 #box2 a{
     text-decoration: none;
