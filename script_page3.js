@@ -82,12 +82,14 @@ const user_points =
 const questions = [question1,question2,question3,question4]; //add all the questions to this list dont forget
 const user_array = [];
 const div0 = document.querySelector("#div0");
+const btns = document.querySelector("footer");
 function start()
 {
     div0.classList.add("hide");
     courant=0;
     divs[courant].classList.remove("hide");
     remplirDiv();
+    btns.classList.remove("hide");
 }
 function remplirDiv()
 {   
