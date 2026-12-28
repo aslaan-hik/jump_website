@@ -1,0 +1,327 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Tsukimi+Rounded:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&display=swap');
+:root
+{
+    --font-color : #6399c9;
+    --border-color : #65ACDD;
+    --baby-blue : #7ebbf1;
+}
+.fuzzy-bubbles-regular {
+    font-family: "Fuzzy Bubbles", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.fuzzy-bubbles-bold {
+    font-family: "Fuzzy Bubbles", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+.tsukimi-rounded-regular {
+    font-family: "Tsukimi Rounded", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-weight: 900;
+}
+
+.hide
+{
+    display: none !important;
+}
+#page3
+{
+    background-image: url("jump_project_images/more_bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 2200px;
+}
+.last_resort
+{
+    height: 200px;
+}
+#header img
+{
+    width: 140px;
+    border: 50%;
+    
+}
+#header
+{
+    background-image: url("jump_project_images/yellow_header.jpg");
+    background-size: cover;
+    display: grid;
+    grid-template-columns: 8fr 1fr;
+    align-items: center;
+    height: 350px;
+}
+#header, main
+{
+    width: 80%;
+    margin: auto;
+}
+#header h1
+{
+    font-size: 130px;
+    margin-left: 50px;
+    color: #B18304;
+}
+#header button
+{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    border: none;
+}
+main
+{
+    background-color: #FEFFEB;
+    height: 1800px;
+    border: 40px solid #D6D751;
+    box-sizing: border-box;
+    font-size: 80px;
+    padding: 100px;
+}
+main div
+{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+}
+#div0 button
+{
+    width: 900px;
+    height: 150px;
+    font-size: 80px;
+    margin-top: 300px;
+    background-color: #FB6C6C;
+    color: white;
+    border-radius: 40px;
+    font-family: 'pixelify sans',sans-serif;
+}
+#div0 p
+{
+    color: #C77A7A;
+}
+#div0 h2
+{
+    color: #BACE39;
+}
+
+
+
+
+
+/*   PAGE 2   */
+#page2
+{
+    background-image: url("jump_project_images/background_second.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#page2_nav, #page2_content
+{
+    width: 1802px; 
+    margin: auto;
+}
+#page2_header{
+    background-image: url("jump_project_images/real_header_1.png");
+    background-size: 100% 100%;
+    background-repeat: no repeat;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'pixelify sans', sans-serif;
+    color: white;
+    text-shadow: 4px 4px 3px rgb(41, 41, 121) ;
+    font-size: 50px;
+    gap: 40px;
+    padding: 20px;
+
+}
+#page2_header p, h1{
+    margin: 0;
+}
+#page2_header p
+{
+    font-size: 20px;
+}
+
+#page2_content
+{
+    background-color: #DAEFFD;
+    
+}
+#page2_nav
+{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+#page2_nav button{
+    background-image: url("jump_project_images/blue_button-removebg-preview.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 250px;
+    height: 80px;
+    border-radius: 30%;
+    background-position: center;
+    background-position-x: center;
+    font-size: 35px;
+    font-family: 'pixelify sans', sans-serif;
+    color: white;
+    background-color: transparent;
+    border: none;
+    margin-top: 20px;
+}
+.page2_subcontent
+{
+    display: grid;
+    grid-template-columns: 25% 75%;
+    grid-template-areas:    "chart box1"
+                            "chart box1"
+                            "chart box2"
+                            "chart box2";
+    grid-gap: 30px ;
+    margin-top: 30px;
+    box-sizing: border-box;
+    width: 1802px;
+    
+}
+#oc_charts
+{
+    grid-area: chart;
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    height: 90%;
+    margin: auto;
+    gap: 10px;
+    
+    align-items: center;
+    border : 7px solid var(--border-color) ; 
+
+    background-image: url("jump_project_images/polka_dots2.png") ;
+    background-size: cover;
+}
+#oc_charts h1
+{
+    color: var(--font-color);
+    background-image: url("jump_project_images/all_ocs-removebg-preview.png");
+    background-size: cover;
+    height: 140px;
+    width: 327px;
+    background-position: center -40px;
+
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    margin-bottom: 30px;
+    margin-top: 30px;
+
+    
+}
+
+#oc_charts select
+{
+    background-color: var(--baby-blue);
+    color: white;
+    width: 90%;
+    height: 60px;
+    font-size: 25px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    font-family: 'pixelify sans',sans serif;
+}
+#box1
+{
+    grid-area: box1;
+    border: 7px solid var(--border-color);
+    width: 1200px;
+    font-size: 30px;
+    background-color: #EFF8FC;
+}
+#writing
+{
+    padding: 20px;
+}
+#box2
+{
+    grid-area: box2;
+    width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+#box2 button
+{
+    height: 150px;
+    font-size: 50px;
+    background-color: var(--baby-blue);
+    color: white;
+    border-radius: 30px;
+}
+#box2 a{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+
+
+/*         PAGE 1       */
+
+#page1{
+    background-image: url("bg_1.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    height: 1289px;
+    width: 100%;
+    aspect-ratio: 2291 / 1289;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+#div_page_1{
+        
+        margin-top: 8%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 581px;
+        height: 545;
+        font-family: 'pixelify sans',sans-serif;
+
+        
+}
+#div_page_1 h1{
+    font-size: 128px;
+    text-align: center;
+    color: white;
+    text-shadow: 10px 10px 10px blue;
+}
+#div_page_1 button{
+    width: 411px;
+    height: 159px;
+    background-color: blue;
+    border-radius: 15px;
+}
+#div_page_1 button a{
+    text-decoration: none;
+    color: white;
+    font-size: 96px;
+    font-family: 'pixelify sans',sans-serif;
+}
+
