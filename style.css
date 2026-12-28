@@ -284,8 +284,8 @@ main div
     background-image: url("bg_1.png");
     background-size: 100% 100%;
     background-repeat: no-repeat;
-    height: 1289px;
-    width: 100%;
+    height: auto;
+
     aspect-ratio: 2291 / 1289;
     position: relative;
     display: flex;
@@ -300,28 +300,29 @@ main div
         display: flex;
         flex-direction: column;
         align-items: center;
-        width: 581px;
-        height: 545;
+        width: 40%;
+        height: 60%;
         font-family: 'pixelify sans',sans-serif;
 
         
 }
 #div_page_1 h1{
-    font-size: 128px;
+    font-size: 7vw;
     text-align: center;
     color: white;
     text-shadow: 10px 10px 10px blue;
 }
 #div_page_1 button{
-    width: 411px;
-    height: 159px;
+    width: 50%;
+    height: 20%;
     background-color: blue;
     border-radius: 15px;
+    margin-top: 20px;
 }
 #div_page_1 button a{
     text-decoration: none;
     color: white;
-    font-size: 96px;
+    font-size: 4vw;
     font-family: 'pixelify sans',sans-serif;
 }
 
